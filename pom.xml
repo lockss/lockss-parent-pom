@@ -2477,14 +2477,23 @@ Local directory: ${user.dir}
           <compilerArgs>
             <arg>-XDenableSunApiLintControl</arg>
           </compilerArgs>
+          <!-- Since JDK 23, javac no longer runs annotation processors found
+               on the classpath by default; put Lombok on the processor path
+               explicitly. -->
           <annotationProcessors>
             <annotationProcessor>org.apache.logging.log4j.core.config.plugins.processor.PluginProcessor</annotationProcessor>
+            <annotationProcessor>lombok.launch.AnnotationProcessorHider$AnnotationProcessor</annotationProcessor>
           </annotationProcessors>
           <annotationProcessorPaths>
             <path>
               <groupId>org.apache.logging.log4j</groupId>
               <artifactId>log4j-core</artifactId>
               <version>${version.group.log4j}</version>
+            </path>
+            <path>
+              <groupId>org.projectlombok</groupId>
+              <artifactId>lombok</artifactId>
+              <version>${version.plugin.lombok-plugin}</version>
             </path>
           </annotationProcessorPaths>
         </configuration>
