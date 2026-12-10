@@ -2443,6 +2443,16 @@ Local directory: ${user.dir}
           <compilerArgs>
             <arg>-XDenableSunApiLintControl</arg>
           </compilerArgs>
+          <!-- Since JDK 23, javac no longer runs annotation processors found
+               on the classpath by default; put Lombok on the processor path
+               explicitly. -->
+          <annotationProcessorPaths>
+            <path>
+              <groupId>org.projectlombok</groupId>
+              <artifactId>lombok</artifactId>
+              <version>${version.plugin.lombok-plugin}</version>
+            </path>
+          </annotationProcessorPaths>
         </configuration>
         <executions>
 
