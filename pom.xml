@@ -1238,6 +1238,7 @@ POSSIBILITY OF SUCH DAMAGE.
     <version.dependency.springdoc>3.1.1</version.dependency.springdoc>
     <version.dependency.webarchive-commons>1.1.8</version.dependency.webarchive-commons>
     <version.dependency.xmlunit>1.6</version.dependency.xmlunit>
+    <version.dependency.httpcomponents.client5>5.6.4</version.dependency.httpcomponents.client5>
 
     <!-- END properties section: dependency versions -->
 
@@ -1527,7 +1528,7 @@ POSSIBILITY OF SUCH DAMAGE.
       <dependency>
         <groupId>org.apache.httpcomponents.client5</groupId>
         <artifactId>httpclient5</artifactId>
-        <version>5.6.4</version>
+        <version>${version.dependency.httpcomponents.client5}</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
