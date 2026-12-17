@@ -2990,7 +2990,7 @@ Local directory: ${user.dir}
             <configuration>
               <rules>
                 <requireJavaVersion>
-                  <version>[25.0,)</version>
+                  <version>[25.0,26.0)</version>
                 </requireJavaVersion>
                 <requireProfileIdsExist/>
               </rules>
